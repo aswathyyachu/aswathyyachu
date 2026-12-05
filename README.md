@@ -1,6 +1,8 @@
 <div align="center">
-
-# Hi 👋, I'm Aswathi
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,100:36BCF7&height=180&section=header&text=Aswathyy&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
+</p>
+# Hi 👋, I'm Aswathyy
 
 ### B.Tech Information Technology Student
 *Aspiring Software Developer 💻*
@@ -25,6 +27,7 @@ Building my skills one line of code at a time.
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,java,html,css,git,github,vscode" />
+  <p align="center">
 </p>
 
 ## 📊 GitHub Stats
@@ -58,7 +61,9 @@ Building my skills one line of code at a time.
 ✨ Check out my repositories and coding journey!
 
 [Explore My GitHub](https://github.com/aswathyyachu?tab=repositories)
-
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=aswathyyachu&theme=tokyonight" />
+</p>
 ---
 
 ## 🤝 Connect With Me
@@ -67,4 +72,15 @@ Building my skills one line of code at a time.
   <a href="https://github.com/aswathyyachu">
     GitHub Profile
   </a>
+</p>
+## 💻 Languages
+
+<p align="center">
+    <img src="https://skillicons.dev/icons?i=python,java,html,css" />
+</p>
+<p align="center">
+  <b>✨ Thanks for visiting my profile! ✨</b>
+</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,100:36BCF7&height=100&section=footer" width="100%" />
 </p>
