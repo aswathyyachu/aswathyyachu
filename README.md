@@ -10,7 +10,9 @@ Building my skills one line of code at a time.
 ---
 
 </div>
-
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Aspiring+Software+Developer;B.Tech+IT+Student;Learning+Python+and+Java" />
+</p>
 ## 🚀 About Me
 
 - 🎓 B.Tech Information Technology Student
