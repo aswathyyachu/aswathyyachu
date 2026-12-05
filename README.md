@@ -35,8 +35,6 @@ Building my skills one line of code at a time.
 
 </div>
 
-## 🤝 Connect With Me
-
 - GitHub: [@aswathyyachu](https://github.com/aswathyyachu)
 
 ---
@@ -46,3 +44,26 @@ Building my skills one line of code at a time.
 *✨ Learning • Building • Growing ✨*
 
 </div>
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,html,css,git,github,vscode" />
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=aswathyyachu&show_icons=true&theme=tokyonight" />
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/aswathyyachu">
+    GitHub Profile
+  </a>
+</p>
