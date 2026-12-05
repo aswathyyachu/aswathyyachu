@@ -51,12 +51,11 @@ Building my skills one line of code at a time.
 </p>
 
 ---
+## 📊 GitHub Activity
 
-## 📊 GitHub Statistics
+✨ Check out my repositories and coding journey!
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aswathyyachu&show_icons=true&theme=tokyonight" />
-</p>
+[Explore My GitHub](https://github.com/aswathyyachu?tab=repositories)
 
 ---
 
