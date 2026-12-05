@@ -3,7 +3,7 @@
 <table>
 <tr>
 <td width="25%" align="center">
-<img src="./assets/girl-left.png" width="170" alt="Girl illustration"/>
+<img src="./girl-left.png.jpeg" width="170" alt="Girl illustration"/>
 </td>
 <td width="50%" align="center">
 
@@ -17,7 +17,7 @@ Dream • Learn • Code • Grow
 
 </td>
 <td width="25%" align="center">
-<img src="./assets/girl-right.png" width="170" alt="Girl illustration"/>
+<img src="./girl-right.png.jpeg" width="170" alt="Girl illustration"/>
 </td>
 </tr>
 </table>
