@@ -53,7 +53,7 @@ Dream • Learn • Code • Grow
 </td>
 <td width="35%" align="center" valign="middle">
 
-<img src="./assets/about-girl.png" width="210" alt="About me girl illustration"/>
+<img src="./assests/rep2.jpeg" width="210" alt="About me girl illustration"/>
 
 Keep Learning 🌸
 
